@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+<<<<<<< HEAD
 use App\Http\Controllers\ProductController;
 use App\Http\Controllers\CartController;
 
@@ -12,3 +13,9 @@ Route::post('/cart/remove/{id}', [CartController::class, 'remove'])->name('cart.
 Route::get('/contact', function () {
     return view('pages.contact');
 })->name('contact');
+=======
+
+Route::get('/', function () {
+    return view('pages.landing');
+});
+>>>>>>> 66c6a53ad23c49a8870c932810609562276fa1cc
